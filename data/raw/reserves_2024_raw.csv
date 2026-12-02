@@ -1,0 +1,64 @@
+metal,country,iso3,reserves_t,world_total_t,unit,source,notes
+lithium,Argentina,ARG,4000000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,Reserves revised on company and Government reports
+lithium,Australia,AUS,7000000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,"JORC-compliant or equivalent reserves were 4,800,000 t"
+lithium,Brazil,BRA,390000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,
+lithium,Canada,CAN,1200000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,
+lithium,Chile,CHL,9300000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,
+lithium,China,CHN,3000000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,
+lithium,Namibia,NAM,14000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,
+lithium,Portugal,PRT,60000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,
+lithium,United States,USA,1800000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,
+lithium,Zimbabwe,ZWE,480000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,
+lithium,Other countries,XXX,2800000,30000000,t Li content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Lithium chapter,"Other countries with reported reserves include Austria, Congo (Kinshasa), Czechia, Finland, Germany, Ghana, Mali, Mexico, Serbia, and Spain"
+cobalt,Australia,AUS,1700000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,"JORC-compliant or equivalent reserves were 610,000 t"
+cobalt,Canada,CAN,220000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,Congo (Kinshasa),COD,6000000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,Cuba,CUB,500000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,Indonesia,IDN,640000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,Madagascar,MDG,100000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,New Caledonia,NCL,,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,Reserves not available (NA)
+cobalt,Papua New Guinea,PNG,62000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,Philippines,PHL,260000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,Russia,RUS,250000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,Turkey,TUR,91000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,United States,USA,70000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+cobalt,Other countries,XXX,800000,11000000,t Co content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Cobalt chapter,
+nickel,Australia,AUS,24000000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,"JORC-compliant or equivalent reserves were 8,600,000 t"
+nickel,Brazil,BRA,16000000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,
+nickel,Canada,CAN,2200000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,
+nickel,China,CHN,4400000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,
+nickel,Indonesia,IDN,55000000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,
+nickel,New Caledonia,NCL,7100000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,overseas territory of France
+nickel,Philippines,PHL,4800000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,
+nickel,Russia,RUS,8300000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,
+nickel,United States,USA,310000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,
+nickel,Other countries,XXX,9100000,130000000,t Ni content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Nickel chapter,"USGS reports ""more than 9,100,000 t""; 9,100,000 used as a lower bound; world total is ""more than 130,000,000 t"""
+graphite,Brazil,BRA,74000000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Canada,CAN,5900000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,China,CHN,81000000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,India,IND,8600000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Korea North,PRK,2000000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Korea Republic of,KOR,1800000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Madagascar,MDG,27000000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Mexico,MEX,3100000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Mozambique,MOZ,25000000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Norway,NOR,600000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Russia,RUS,14000000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Sri Lanka,LKA,1500000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Tanzania,TZA,18000000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Turkey,TUR,6900000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Vietnam,VNM,9700000,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,
+graphite,Austria,AUT,,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,Included in world total; no separate figure published
+graphite,Germany,DEU,,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,Included in world total; no separate figure published
+graphite,Ukraine,UKR,,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,Included in world total; no separate figure published
+graphite,United States,USA,,290000000,t natural graphite,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Graphite (Natural) chapter,Included in world total; no separate figure published
+manganese,Australia,AUS,500000000,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,"JORC-compliant or equivalent reserves were 110,000,000 t"
+manganese,Brazil,BRA,270000000,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,
+manganese,China,CHN,280000000,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,
+manganese,Cote d'Ivoire,CIV,,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,Reserves not available (NA)
+manganese,Gabon,GAB,61000000,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,
+manganese,Ghana,GHA,13000000,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,
+manganese,India,IND,34000000,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,
+manganese,Malaysia,MYS,,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,Reserves not available (NA)
+manganese,South Africa,ZAF,560000000,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,
+manganese,Other countries,XXX,,1700000000,t Mn content,USGS Mineral Commodity Summaries 2025 (Jan 2025) — Manganese chapter,USGS reports "Small"
