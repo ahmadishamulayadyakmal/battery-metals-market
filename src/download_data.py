@@ -19,11 +19,11 @@ USD 12,000/t, against USD 132,771/t for IMF lithium metal in
 October 2026. See data/SOURCES.md.
 
 No IMF PCPS monthly series exists for cobalt, natural graphite or
-manganese (verified 2 Dec 2026: PCOBALT, PMANG and PGRAPHITE return
+manganese (verified 3 Dec 2026: PCOBALT, PMANG and PGRAPHITE return
 no data). Annual benchmark prices for cobalt, lithium carbonate and
-graphite come from USGS MCS 2025 instead (see
-data/raw/annual_prices_raw.csv); no open-access manganese price
-series was found.
+graphite come from USGS MCS 2026 instead (see
+data/raw/annual_prices_raw.csv); manganese's annual price is in USD
+per metric ton unit, first published in MCS 2026.
 
 Output: data/prices_monthly.csv, monthly, window 2015-01 to 2026-10.
 Run: python -m src.download_data  (from the repo root)

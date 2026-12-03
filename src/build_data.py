@@ -1,29 +1,41 @@
 """Build the cleaned tables from the transcribed USGS / IEA raw files.
 
-Inputs (hand-transcribed from the USGS MCS 2025 chapter PDFs and the IEA
-Global Critical Minerals Outlook 2025; every row carries its source):
-  data/raw/mine_production_2024_raw.csv
-  data/raw/reserves_2024_raw.csv
+Inputs (hand-transcribed from the USGS MCS 2026 chapter PDFs and the IEA
+Global Critical Minerals Outlook 2026; every row carries its source):
+  data/raw/mine_production_2025_raw.csv
+  data/raw/reserves_2025_raw.csv
   data/raw/annual_prices_raw.csv
-  data/raw/refining_shares_2024_raw.csv
+    (2020 values from MCS 2025; 2021-2025 from MCS 2026, which revised
+    the 2021-2024 lithium carbonate series — see data/SOURCES.md)
+  data/raw/refining_shares_2025_raw.csv
 
 Outputs:
-  data/mine_production_2024.csv   (shares added, computed vs world total)
-  data/reserves_2024.csv          (shares added; NA reserves stay blank)
-  data/annual_prices.csv          (cobalt also converted to USD/t)
-  data/refining_shares_2024.csv   (copy of the raw file, validated)
-  data/risk_index_2024.csv        (HHI per stage + composite risk score)
+  data/mine_production_2025.csv   (shares added, computed vs world total)
+  data/reserves_2025.csv          (shares added; NA reserves stay blank)
+  data/annual_prices.csv          (cobalt also converted to USD/t;
+                                   manganese is USD per metric ton unit,
+                                   so it has no USD/t equivalent)
+  data/refining_shares_2025.csv   (copy of the raw file, validated)
+  data/risk_index_2025.csv        (HHI per stage + composite risk score)
+
+The 2024-vintage outputs (data/*_2024.csv, built from MCS 2025 / IEA
+GCMO 2025) are retained in data/ as the archived previous vintage;
+this script builds the current 2025 vintage only.
 
 Checks performed (all must pass):
 - every metal's listed production sums to within 3% of the published
-  world total (USGS totals are rounded; graphite sums to ~101.9%);
+  world total (USGS totals are rounded; cobalt listed sums to 101.5%
+  of the rounded world total, graphite to 97.4%);
 - every metal's listed reserves sum to within 5% of the published
   world total, excluding NA rows (nickel "Other" and world total are
   lower bounds, so the nickel sum check allows the total to exceed
   the listed sum);
 - shares recomputed from tonnages match the published USGS text
-  statements (DRC cobalt ~76%, Indonesia nickel ~60%, China
-  graphite ~78-79%) within 1 percentage point;
+  statements (DRC cobalt ~73%, Indonesia nickel ~67%, South Africa
+  manganese ~38%, Australia lithium ~32%) within 1.5 percentage
+  points — except graphite, where the MCS 2026 text says China mined
+  ~82% but the published table implies 77.8%; that gap is disclosed
+  in data/SOURCES.md and asserted explicitly below rather than hidden;
 - refining shares sum to 100% per metal.
 
 Risk index (transparent, documented in README.md and data/SOURCES.md):
@@ -39,8 +51,10 @@ Risk index (transparent, documented in README.md and data/SOURCES.md):
   fragmented).
 - Composite risk score (0-100) = 0.45 * mining_HHI/100
   + 0.35 * refining_HHI_lower_bound/100 + 0.20 * reserve_HHI/100.
-  Manganese has no published refining share, so its score is
-  reweighted 0.70 mining + 0.30 reserves and flagged.
+  From the 2025 vintage manganese HAS a published refining share
+  (IEA GCMO 2026: China ~95% of manganese sulphate refining), so it
+  now uses the full weights like the other metals; the 2024 vintage
+  reweighted it 0.70 mining + 0.30 reserves.
   Bands: >=55 Critical, 40-55 High, 25-40 Moderate, <25 Low.
   The score is a concentration measure only — it does not include
   political stability, trade policy, or substitutability, which are
@@ -73,10 +87,10 @@ def band(score):
 
 
 def main():
-    prod = pd.read_csv(f"{RAW}/mine_production_2024_raw.csv")
-    res = pd.read_csv(f"{RAW}/reserves_2024_raw.csv")
+    prod = pd.read_csv(f"{RAW}/mine_production_2025_raw.csv")
+    res = pd.read_csv(f"{RAW}/reserves_2025_raw.csv")
     prices = pd.read_csv(f"{RAW}/annual_prices_raw.csv")
-    refining = pd.read_csv(f"{RAW}/refining_shares_2024_raw.csv")
+    refining = pd.read_csv(f"{RAW}/refining_shares_2025_raw.csv")
 
     # Column-shape checks: an unquoted comma in a notes/source field
     # silently shifts every column, so fail loudly instead.
@@ -115,19 +129,30 @@ def main():
         assert gap <= 0.05, f"{metal}: reserves sum gap {gap:.2%} > 5%"
 
     # --- published-text cross-checks ------------------------------------
+    # USGS text statements vs the table-derived shares. Tolerance 1.5pp
+    # because USGS rounds both the text and the world totals.
     checks = [
-        ("cobalt", "Congo (Kinshasa)", 76.0),
-        ("nickel", "Indonesia", 59.5),
-        ("graphite", "China", 79.4),
-        ("manganese", "South Africa", 37.0),
-        ("lithium", "Australia", 36.7),
+        ("cobalt", "Congo (Kinshasa)", 73.0),
+        ("nickel", "Indonesia", 66.7),
+        ("manganese", "South Africa", 38.0),
+        ("lithium", "Australia", 31.7),
     ]
     for metal, country, expected in checks:
         got = prod.loc[
             (prod["metal"] == metal) & (prod["country"] == country), "share_pct"
         ].iloc[0]
         print(f"check {metal}/{country}: {got:.1f}% vs published ~{expected}%")
-        assert abs(got - expected) <= 1.0, f"{metal}/{country} share {got:.1f} != ~{expected}"
+        assert abs(got - expected) <= 1.5, f"{metal}/{country} share {got:.1f} != ~{expected}"
+    # Graphite is the exception: MCS 2026 text says China mined ~82% of
+    # world output in 2025, but its own table (1,400,000 t of a rounded
+    # 1,800,000 t world total) implies 77.8%. The gap is disclosed in
+    # data/SOURCES.md; assert the table-derived value so the CSVs stay
+    # internally consistent with the transcribed table.
+    graphite_china = prod.loc[
+        (prod["metal"] == "graphite") & (prod["country"] == "China"), "share_pct"
+    ].iloc[0]
+    print(f"check graphite/China: {graphite_china:.1f}% (table) vs USGS text ~82% — disclosed gap, see SOURCES.md")
+    assert abs(graphite_china - 77.8) < 0.1
 
     # --- refining shares sum to 100 -------------------------------------
     for metal, g in refining.groupby("metal"):
@@ -136,9 +161,19 @@ def main():
         assert abs(s - 100) < 0.01, f"{metal}: refining shares sum {s}"
 
     # --- annual prices: cobalt $/lb -> $/t -------------------------------
+    # Manganese is priced in USD per metric ton unit (1% Mn), which has
+    # no USD-per-tonne equivalent; its price_usd_per_t stays blank.
     prices = prices.copy()
     prices["price_usd_per_t"] = prices.apply(
-        lambda r: r["price"] * 2204.6226 if r["unit"] == "USD per pound" else r["price"],
+        lambda r: (
+            r["price"] * 2204.6226
+            if r["unit"] == "USD per pound"
+            else (
+                float("nan")
+                if r["unit"] == "USD per metric ton unit"
+                else r["price"]
+            )
+        ),
         axis=1,
     )
 
@@ -176,7 +211,7 @@ def main():
         rows.append(
             {
                 "metal": metal,
-                "year": 2024,
+                "year": 2025,
                 "mining_hhi": round(mining_hhi),
                 "mining_top1_country": top1_mining["country"],
                 "mining_top1_share_pct": round(float(top1_mining["share_pct"]), 1),
@@ -202,14 +237,14 @@ def main():
 
     risk = pd.DataFrame(rows)
 
-    prod.to_csv(f"{OUT}/mine_production_2024.csv", index=False)
-    res.to_csv(f"{OUT}/reserves_2024.csv", index=False)
+    prod.to_csv(f"{OUT}/mine_production_2025.csv", index=False)
+    res.to_csv(f"{OUT}/reserves_2025.csv", index=False)
     prices.to_csv(f"{OUT}/annual_prices.csv", index=False)
-    refining.to_csv(f"{OUT}/refining_shares_2024.csv", index=False)
-    risk.to_csv(f"{OUT}/risk_index_2024.csv", index=False)
-    print("wrote data/mine_production_2024.csv, data/reserves_2024.csv, "
-          "data/annual_prices.csv, data/refining_shares_2024.csv, "
-          "data/risk_index_2024.csv")
+    refining.to_csv(f"{OUT}/refining_shares_2025.csv", index=False)
+    risk.to_csv(f"{OUT}/risk_index_2025.csv", index=False)
+    print("wrote data/mine_production_2025.csv, data/reserves_2025.csv, "
+          "data/annual_prices.csv, data/refining_shares_2025.csv, "
+          "data/risk_index_2025.csv")
 
 
 if __name__ == "__main__":

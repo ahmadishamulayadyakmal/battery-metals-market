@@ -1,0 +1,63 @@
+metal,country,iso3,reserves_t,world_total_t,unit,source,notes
+lithium,Argentina,ARG,4400000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,Australia,AUS,8400000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,"JORC-compliant or equivalent reserves were 5,100,000 t"
+lithium,Brazil,BRA,540000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,Canada,CAN,1600000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,Chile,CHL,9200000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,China,CHN,4600000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,Mali,MLI,370000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,Portugal,PRT,60000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,United States,USA,4400000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,Zimbabwe,ZWE,500000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,
+lithium,Other countries,XXX,2400000,37000000,t Li content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Lithium chapter,"Other countries with reported reserves include Austria, Congo (Kinshasa), Czechia, Finland, Germany, Ghana, Mexico, Namibia, Serbia, and Spain"
+cobalt,Australia,AUS,1700000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,"JORC-compliant or equivalent reserves were 680,000 t"
+cobalt,Canada,CAN,220000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,China,CHN,160000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Congo (Kinshasa),COD,6000000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Cuba,CUB,500000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Indonesia,IDN,760000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Madagascar,MDG,100000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Papua New Guinea,PNG,84000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Philippines,PHL,260000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Russia,RUS,800000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Turkey,TUR,91000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,United States,USA,70000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+cobalt,Other countries,XXX,780000,12000000,t Co content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Cobalt chapter,
+nickel,Australia,AUS,25000000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,"JORC-compliant or equivalent reserves were 11,000,000 t"
+nickel,Brazil,BRA,16000000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,
+nickel,Canada,CAN,2200000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,
+nickel,China,CHN,4400000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,
+nickel,Indonesia,IDN,62000000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,
+nickel,New Caledonia,NCL,7100000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,overseas territory of France
+nickel,Philippines,PHL,4800000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,
+nickel,Russia,RUS,8300000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,
+nickel,United States,USA,340000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,
+nickel,Other countries,XXX,9100000,140000000,t Ni content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Nickel chapter,"USGS reports ""more than 9,100,000 t""; 9,100,000 used as a lower bound; world total is ""more than 140,000,000 t"""
+graphite,Brazil,BRA,74000000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Canada,CAN,5900000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,China,CHN,100000000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,India,IND,8600000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Korea North,PRK,2000000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Korea Republic of,KOR,1800000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Madagascar,MDG,27000000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Mexico,MEX,3100000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Mozambique,MOZ,25000000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Norway,NOR,600000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Russia,RUS,14000000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Sri Lanka,LKA,1500000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Tanzania,TZA,18000000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Turkey,TUR,6900000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Vietnam,VNM,9700000,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,
+graphite,Austria,AUT,,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,Included in world total; no separate figure published
+graphite,Germany,DEU,,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,Included in world total; no separate figure published
+graphite,Ukraine,UKR,,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,Included in world total; no separate figure published
+graphite,United States,USA,,310000000,t natural graphite,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Graphite chapter,Included in world total; no separate figure published
+manganese,Australia,AUS,580000000,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,"JORC-compliant or equivalent reserves were 110,000,000 t"
+manganese,Brazil,BRA,300000000,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,
+manganese,China,CHN,260000000,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,
+manganese,Cote d'Ivoire,CIV,,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,Reserves not available (NA)
+manganese,Gabon,GAB,61000000,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,
+manganese,Ghana,GHA,13000000,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,
+manganese,India,IND,34000000,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,
+manganese,South Africa,ZAF,550000000,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,
+manganese,Other countries,XXX,,1800000000,t Mn content,USGS Mineral Commodity Summaries 2026 (Feb 2026) — Manganese chapter,"USGS reports ""Small"""
